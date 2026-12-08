@@ -1,9 +1,15 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"Entropy":
+  url: https://www.mdpi.com/journal/entropy
+  color: "#007a5e"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"IEEE Access":
+  url: https://ieeeaccess.ieee.org/
+  color: "#00629b"
 
-"Vision":
-  color: "#009f36"
+"IFAC":
+  url: https://www.ifac-control.org/
+  color: "#005bbb"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
